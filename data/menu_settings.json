@@ -25,11 +25,12 @@
     "Salmão da avó",
     "Cappuccino",
     "Massa de marisco",
-    "Tofu panado"
+    "Tofu panado",
+    "Tofu à lagareiro"
   ],
   "prices": {
     "Bolo de chocolate": 2.5
   },
-  "updated_at": "2026-11-26T12:32:54.200Z",
+  "updated_at": "2026-11-26T12:32:58.536Z",
   "version": 1
 }
