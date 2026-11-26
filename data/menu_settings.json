@@ -24,11 +24,12 @@
     "Bife à portuguesa",
     "Salmão da avó",
     "Cappuccino",
-    "Massa de marisco"
+    "Massa de marisco",
+    "Tofu panado"
   ],
   "prices": {
     "Bolo de chocolate": 2.5
   },
-  "updated_at": "2026-11-26T12:32:50.690Z",
+  "updated_at": "2026-11-26T12:32:54.200Z",
   "version": 1
 }
