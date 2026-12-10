@@ -24,11 +24,13 @@
     "Bife à portuguesa",
     "Salmão da avó",
     "Cappuccino",
-    "Coxinha"
+    "Coxinha",
+    "Croquete",
+    "Filete de peixe"
   ],
   "prices": {
     "Bolo de chocolate": 2.5
   },
-  "updated_at": "2026-12-10T13:06:54.086Z",
+  "updated_at": "2026-12-10T13:07:20.399Z",
   "version": 1
 }
