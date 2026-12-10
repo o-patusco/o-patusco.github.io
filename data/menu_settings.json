@@ -23,11 +23,12 @@
     "Tofu panado com arroz de tomate",
     "Bife à portuguesa",
     "Salmão da avó",
-    "Cappuccino"
+    "Cappuccino",
+    "Coxinha"
   ],
   "prices": {
     "Bolo de chocolate": 2.5
   },
-  "updated_at": "2026-12-04T20:40:32.009Z",
+  "updated_at": "2026-12-10T13:06:54.086Z",
   "version": 1
 }
