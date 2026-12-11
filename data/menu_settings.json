@@ -27,11 +27,12 @@
     "Coxinha",
     "Croquete",
     "Filete de peixe",
-    "Strogonoff de Seitan"
+    "Strogonoff de Seitan",
+    "Hambúrguer"
   ],
   "prices": {
     "Bolo de chocolate": 2.5
   },
-  "updated_at": "2026-12-10T13:07:23.694Z",
+  "updated_at": "2026-12-11T13:06:44.168Z",
   "version": 1
 }
