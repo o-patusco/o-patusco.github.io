@@ -26,12 +26,11 @@
     "Cappuccino",
     "Coxinha",
     "Filete de peixe",
-    "Strogonoff de Seitan",
-    "Hambúrguer"
+    "Strogonoff de Seitan"
   ],
   "prices": {
     "Bolo de chocolate": 2.5
   },
-  "updated_at": "2026-12-15T19:10:49.028Z",
+  "updated_at": "2026-12-15T19:10:51.754Z",
   "version": 1
 }
