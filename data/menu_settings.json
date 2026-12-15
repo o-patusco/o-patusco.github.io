@@ -25,7 +25,6 @@
     "Salmão da avó",
     "Cappuccino",
     "Coxinha",
-    "Croquete",
     "Filete de peixe",
     "Strogonoff de Seitan",
     "Hambúrguer"
@@ -33,6 +32,6 @@
   "prices": {
     "Bolo de chocolate": 2.5
   },
-  "updated_at": "2026-12-11T13:06:44.168Z",
+  "updated_at": "2026-12-15T19:10:49.028Z",
   "version": 1
 }
